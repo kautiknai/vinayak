@@ -53,6 +53,8 @@ export const SERVICES: ServiceItem[] = [
   { id: 's13', name: 'Keratin Treatment', price: 2000, duration: '90 min', description: 'Professional keratin smoothing', category: 'Hair Spa & Treatments' },
   { id: 's14', name: 'Hair Color', price: 800, duration: '60 min', description: 'Premium hair coloring service', category: 'Hair Spa & Treatments' },
   { id: 's15', name: 'Dandruff Treatment', price: 400, duration: '40 min', description: 'Medicated scalp treatment', category: 'Hair Spa & Treatments' },
+  { id: 's16', name: 'Hair Botox', price: 3000, duration: '150 min', description: 'Premium hair restoration therapy', category: 'Hair Spa & Treatments' },
+  { id: 's17', name: 'Nano Plasting', price: 3500, duration: '180 min', description: 'Advanced nano-technology hair smoothing & repair', category: 'Hair Spa & Treatments' },
 ];
 
 export const SERVICE_CATEGORIES = ['Haircuts', 'Beard Grooming', 'Royal Combo Packs', 'Hair Spa & Treatments'] as const;
